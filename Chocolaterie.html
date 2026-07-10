@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Chocolatier</title>
+
+</head>
+
+<body class="bg-amber-100">
+
+    <header class="bg-amber-10 shadow-md">
+
+        <div class="max-w-7xl mx-auto px-6 py-4">
+
+            <div class="flex items-center justify-between">
+
+                <!-- Logo -->
+
+                <a href="#" class="text-2xl">
+                    Chocolatier Bakery
+                </a>
+
+                <!-- Navigation Desktop -->
+
+                <nav class="hidden md:flex items-center gap-8">
+
+                    <a href="#" class="text-slate-700">
+                        Menu
+                    </a>
+
+                    <a href="#" class="text-slate-700">
+                        Our Story
+                    </a>
+
+                    <a href="#" class="text-slate-700">
+                        Order
+                    </a>
+
+                    <a href="#" class="text-slate-700">
+                        Contact
+                    </a>
+
+                </nav>
+
+
+            </div>
+
+            <!-- Menu Mobile -->
+
+            <label for="burger" class="md:hidden cursor-pointer">
+
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     class="w-8 h-8 text-slate-700"
+                     fill="none"
+                     viewBox="0 0 24 24"
+                     stroke="currentColor">
+                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                          d="M4 6h16M4 12h16M4 18h16"/>
+
+                </svg>
+            </label>
+        </div>
+
+        <input type="checkbox" id="burger" class="hidden peer">
+
+        <!-- Menu mobile -->
+        <nav class="hidden peer-checked:flex flex-col gap-4 mt-4 md:hidden">
+            <a href="#" class="text-slate-700">Menu</a>
+            <a href="#" class="text-slate-700">Our Story</a>
+            <a href="#" class="text-slate-700">Order</a>
+            <a href="#" class="text-slate-700">Contact</a>
+        </nav>
+
+    </div>
+    </header>
+
+
+
+   <section class="w-full">
+    <div class="bg-amber-100 w-full shadow-md overflow-hidden rounded-xl">
+
+        <div class="grid md:grid-cols-2 gap-6 p-8 items-center">
+
+            <div>
+                <div class="text-sm font-semibold tracking-wide uppercase">
+                    SMALL-BATCH PASTRIES
+                </div>
+
+                <h1 class="mt-1 block text-4xl leading-tight font-bold text-black">
+                    Elegant bakery<br> boxes.
+                </h1>
+
+                <p class="mt-2 text-black">
+                    Browse, add to cart, and place a pickup request.
+                </p>
+
+                <button class="mt-4 px-5 py-2 rounded-lg border border-slate-300 bg-black text-white">
+                    Order now
+                </button>
+            </div>
+
+            <div class="flex justify-center">
+                <img src="https://picsum.photos/400/500"
+                     alt="Image"
+                     class="max-w-full rounded-3xl">
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+    <section class="w-full">
+    <div class="grid grid-cols-1 md:grid-cols-3 p-8 gap-6">
+
+        <!-- CARD 1 -->
+        <div class="bg-amber-100 w-full rounded-3xl p-4">
+            <div class="h-full flex flex-col rounded-lg overflow-hidden shadow-lg bg-white">
+                <div class="bg-pink-600 h-24 flex items-center justify-center"></div>
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold mb-2">Midnight Ganache Tart</h2>
+                    <p class="text-gray-700">Dark chocolate custard and smoked sea salt.</p>
+                    <p class="mt-2">$12</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="bg-amber-100 w-full rounded-3xl p-4">
+            <div class="h-full flex flex-col rounded-lg overflow-hidden shadow-lg bg-white">
+                <div class="bg-yellow-500 h-24 flex items-center justify-center"></div>
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold mb-2">Vanilla Cloud Croissant</h2>
+                    <p class="text-gray-700">Butter pastry with vanilla cream.</p>
+                    <p class="mt-2">$12</p>
+                </div>
+            </div>
+        </div>
+
+ <div class="bg-amber-100 w-full rounded-3xl p-4 hidden md:block">
+            <div class="h-full flex flex-col rounded-lg overflow-hidden shadow-lg bg-white">
+                <div class="bg-yellow-500 h-24 flex items-center justify-center"></div>
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold mb-2">Atelier Celebration Box</h2>
+                    <p class="text-gray-700">Four polished mini cakes with rotating chocolate and fruit finishes.</p>
+                    <p class="mt-2">$12</p>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+<section class="hidden sm:block w-full">
+    <h1 class="mt-1 block text-4xl leading-tight font-bold text-black">
+                    Ten ways to make the table feel special
+                </h1>
+    <div class="grid md:grid-cols-3 ms:hidden p-8 gap-6">
+
+        
+        <div class="bg-amber-100 w-full rounded-3xl p-4">
+            <div class="h-full flex flex-col rounded-lg overflow-hidden shadow-lg bg-white">
+                <div class="bg-pink-600 h-24 flex items-center justify-center"></div>
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold mb-2">Midnight Ganache Tart</h2>
+                    <p class="text-gray-700">Dark chocolate custard and smoked sea salt.</p>
+                    <p class="mt-2">$12</p>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="bg-amber-100 w-full rounded-3xl p-4">
+            <div class="h-full flex flex-col rounded-lg overflow-hidden shadow-lg bg-white">
+                <div class="bg-yellow-500 h-24 flex items-center justify-center"></div>
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold mb-2">Vanilla Cloud Croissant</h2>
+                    <p class="text-gray-700">Butter pastry with vanilla cream.</p>
+                    <p class="mt-2">$12</p>
+                </div>
+            </div>
+        </div>
+
+ <div class="bg-amber-100 w-full rounded-3xl p-4 hidden md:block">
+            <div class="h-full flex flex-col rounded-lg overflow-hidden shadow-lg bg-white">
+                <div class="bg-yellow-500 h-24 flex items-center justify-center"></div>
+                <div class="p-6">
+                    <h2 class="text-2xl font-bold mb-2">Atelier Celebration Box</h2>
+                    <p class="text-gray-700">Four polished mini cakes with rotating chocolate and fruit finishes.</p>
+                    <p class="mt-2">$12</p>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+
+    <footer>
+
+<button class="mt-4 px-20 py-8 rounded-lg border border-slate-300 bg-black text-white block mx-auto">
+                    Added to your cart!  See cart here
+                </button>
+
+                
+
+    </footer>
+
+</body>
